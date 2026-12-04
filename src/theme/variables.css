@@ -1,0 +1,77 @@
+:root {
+  /* Fond blanc garanti */
+  --ion-background-color: #ffffff;
+  --ion-background-color-rgb: 255, 255, 255;
+  --ion-text-color: #3e2723;
+
+  /* Bleu roi (couleur principale : boutons, actions) */
+  --ion-color-primary: #1d4ed8;
+  --ion-color-primary-rgb: 29, 78, 216;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #1a45be;
+  --ion-color-primary-tint: #3460dc;
+
+  /* Marron chaleureux (couleur secondaire) */
+  --ion-color-secondary: #7c4a2d;
+  --ion-color-secondary-rgb: 124, 74, 45;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-shade: #6d4128;
+  --ion-color-secondary-tint: #895c42;
+
+  /* Cartes et barres */
+  --ion-card-background: #fffdfb;
+  --ion-toolbar-background: #ffffff;
+  --ion-toolbar-color: #7c4a2d;
+  --ion-item-background: #ffffff;
+}
+
+/* En-tête doux avec petite ligne marron clair */
+ion-header ion-toolbar {
+  border-bottom: 1.5px solid #efe4dc;
+  font-weight: 700;
+}
+
+/* Cartes mignonnes arrondies */
+ion-card {
+  border-radius: 20px;
+  border: 1.5px solid #efe4dc;
+  box-shadow: 0 6px 18px rgba(124, 74, 45, 0.08);
+}
+
+/* Boutons arrondis */
+ion-button {
+  --border-radius: 14px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+/* Éléments de la liste billets */
+ion-list {
+  background: transparent;
+}
+
+ion-item {
+  --border-radius: 16px;
+  --border-color: transparent;
+  margin-bottom: 10px;
+  border: 1.5px solid #efe4dc;
+  border-radius: 16px;
+  box-shadow: 0 3px 10px rgba(29, 78, 216, 0.06);
+}
+
+ion-item h2 {
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+ion-item p {
+  color: #7c4a2d;
+}
+
+/* Champs de saisie */
+ion-input,
+ion-textarea {
+  --border-radius: 14px;
+  --border-color: #d7c3b5;
+  --highlight-color-focused: #1d4ed8;
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "721524098629",
+    "project_id": "orgamobile-80905",
+    "storage_bucket": "orgamobile-80905.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721524098629:android:7cc87e92529bfe8997052c",
+        "android_client_info": {
+          "package_name": "io.ionic.starter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAztYlpu1Zq01xKon0ba_-V9716LciSROw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

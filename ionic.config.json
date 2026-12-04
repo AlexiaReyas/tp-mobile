@@ -1,0 +1,7 @@
+{
+  "name": "mon-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
